@@ -28,3 +28,42 @@ npm -v
 Since our program is hosted on GitHub, you will also need to configure your own Git and connect it to your GitHub account.
 
 After confirmation, [fork](https://github.com/fuckur-mom/home/fork) our repository to your own account.
+
+## Start to develop
+
+Efficient development and good code quality are inseparable from a good editor. 
+
+I recommend the WebStorm editor to you, it has comprehensive parsing and testing features to ensure your syntax and code quality meet our requirements.
+
+Our minimum requirement is that WebStorm cannot have excessive warnings after development is over.
+
+And, please use Prettier for code formatting.
+
+More rules make it depend on the situation.
+
+## Commit and Pull Request
+
+We have stricter regulations on Commit Log. The format is as follows:
+
+```
+[type]: [major changes description]
+
+* [Detail]
+* [Detail]
+...
+```
+
+For example：
+
+```
+Feat: Provides a proof of the grand unified theory.
+```
+
+Type can choose from the following:
+
+* Feat (For major updates or features)
+* Fix (For fixing bugs)
+* Chore (For optimizations, updates but no significant changes)
+* Refactor (For component refactoring, with optimizations but no obvious features)
+* Doc (For document updates, minor changes to the document and minor changes to page text)
+* Test (For adding or changing test cases)
