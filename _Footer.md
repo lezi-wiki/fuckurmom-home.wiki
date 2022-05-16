@@ -1,0 +1,1 @@
+Wiki content copyright belongs to Fuckur Mom Group.
