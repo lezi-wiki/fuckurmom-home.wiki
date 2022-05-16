@@ -61,9 +61,9 @@ Feat: Provides a proof of the grand unified theory.
 
 Type can choose from the following:
 
-* Feat (For major updates or features)
-* Fix (For fixing bugs)
-* Chore (For optimizations, updates but no significant changes)
-* Refactor (For component refactoring, with optimizations but no obvious features)
-* Doc (For document updates, minor changes to the document and minor changes to page text)
-* Test (For adding or changing test cases)
+* **Feat** (For major updates or features)
+* **Fix** (For fixing bugs)
+* **Chore** (For optimizations, updates but no significant changes)
+* **Refactor** (For component refactoring, with optimizations but no obvious features)
+* **Doc** (For document updates, minor changes to the document and minor changes to page text)
+* **Test** (For adding or changing test cases)
